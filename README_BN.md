@@ -15,3 +15,7 @@
 
 ## সীমাবদ্ধতা
 এটি প্রথম playable 3D prototype: সাধারণ geometric bus, simplified roadside scenery, selected route points। এটি এখনো পূর্ণাঙ্গ বাস সিমুলেটর নয়; traffic, passenger AI, detailed bus model, actual road width/terrain, full Khulna connector এবং offline CDN caching পরবর্তী কাজ।
+
+
+## Version 2
+বাসের মডেল বড় ও উজ্জ্বল করা হয়েছে, চারপাশের জানালা/চাকা যোগ হয়েছে এবং ক্যামেরা বাসের পেছনে আরও দূরে রাখা হয়েছে। Service worker registration-ও যুক্ত।
