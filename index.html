@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#102b22"><meta name="description" content="Khulna to Koyra 3D Local Bus Simulator">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Khulna to Koyra Bus Simulator</title>
+</head>
+<body>
+<div id="game"></div>
+<div id="topbar"><b>KHULNA → KOYRA</b><span id="speed">0 km/h</span><span id="distance">Route: Betgram–Koyra</span></div>
+<div id="notice">3D ডেমো • বাস চালাতে নিচের কন্ট্রোল ব্যবহার করুন</div>
+<div id="controls">
+ <button id="left" class="steer">◀</button><button id="right" class="steer">▶</button>
+ <button id="brake">BRAKE</button><button id="accelerate">ACCEL</button>
+ <button id="camera">ক্যামেরা</button><button id="reset">রিসেট</button>
+</div>
+<div id="loading">গেম লোড হচ্ছে…</div>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.warn));}</script>\n<script type="module" src="game.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+{
+  "name": "Khulna to Koyra Bus Simulator",
+  "short_name": "Khulna-Koyra",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#102b22",
+  "theme_color": "#102b22",
+  "icons": []
+}
